@@ -1,0 +1,35 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#0c0d10;color-scheme:dark}
+body{font:15px/1.45 "Instrument Sans",system-ui,sans-serif;color:#ece8e1;min-height:100vh;max-width:960px;margin:auto;
+  padding:calc(24px + env(safe-area-inset-top)) 16px calc(32px + env(safe-area-inset-bottom));
+  background:radial-gradient(ellipse 90% 420px at 70% -60px,rgba(232,165,75,.14),transparent 70%) no-repeat}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.05;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+header{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:28px}
+h1{font-size:14px;font-weight:400;color:#a7a39c}
+#clock{color:#e8a54b;font-size:20px;font-variant-numeric:tabular-nums}
+#banner{border:1px dashed #ece8e1;border-radius:10px;padding:12px;margin-bottom:12px;font-weight:600;overflow-wrap:anywhere}
+#status{color:#a7a39c;font-size:13px;margin-bottom:12px;min-height:1.4em}
+main{display:grid;gap:22px}
+.board{background:#16181d;border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:22px 18px}
+h2{font:500 30px/1.1 "Newsreader",Georgia,serif}
+.kind,.note,.dest,.clock,.empty,.tag{color:#a7a39c;font-size:13px}
+h3{font-size:14px;font-weight:600;margin:28px 0 4px}
+ul{list-style:none}
+li{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid rgba(255,255,255,.06)}
+.bullet{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:600;font-size:19px;background:#55585f;color:#fff;overflow:hidden}
+.dest{flex:1;min-width:0}
+.when{text-align:right;font-variant-numeric:tabular-nums}
+.mins{font:600 54px/.95 "Barlow Condensed","Arial Narrow",sans-serif}
+.soonest .mins{color:#e8a54b}
+.note{margin-top:18px}
+.rail{height:7px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.14) 0 2px,transparent 2px 14px);border-top:1px solid rgba(255,255,255,.14);animation:rail 6s linear infinite}
+@keyframes rail{to{background-position:14px 0}}
+footer{margin-top:36px;color:#8d8a84;font-size:12px;display:grid;gap:8px}
+a{color:inherit}
+@media(min-width:760px){
+  main{grid-template-columns:1fr 7px 1fr}
+  .rail{height:auto;border-top:0;border-left:1px solid rgba(255,255,255,.14);background:repeating-linear-gradient(rgba(255,255,255,.14) 0 2px,transparent 2px 14px);animation-name:raily}
+}
+@keyframes raily{to{background-position:0 14px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
