@@ -1,1 +1,1 @@
-window.TRAIN_CONFIG = { workerUrl: "https://queens-trains.YOURNAME.workers.dev" };
+window.TRAIN_CONFIG = { workerUrl: "https://queens-trains.tmprofessionalreal.workers.dev" };
